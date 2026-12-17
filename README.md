@@ -1,2 +1,1 @@
-# firstappkivy
-firstappkivy
+# My Tasks - Kivy Android App\n\nA simple task manager built with Python and Kivy. GitHub Actions builds a debug APK using Buildozer.\n
